@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4 Drill 1</title>
+    <style>
+    
+    body {
+        text-align: center;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        background-color: #e8f8e9;
+
+    }
+    .white-box {
+        background-color: rgba(175, 202, 172, 0.8); 
+        padding: 20px 40px;            
+        border-radius: 20px; 
+        border-color: #21693e; 
+        border-style: dotted;
+        color: #09470b;  
+        display: inline-block; 
+        box-shadow: -1px 1px 17px 1px #325148;
+        align-items: center;
+
+    }
+
+    </style>
+</head>
+<body>
+    <h1>electricity consumption classifier</h1>
+    <p>compute how much electricity you consume!</p>
+    <br>
+    <div class="white-box">
+    <form>
+        <input type="number" id="num1" placeholder="input kilowatt per hour"><br>
+        <input type="button" onclick="compute_kilowhat()" value="consumption classification"><br>
+    </form></div>
+    <br>
+    <div id="display1" style="color: red; text-align: center;"></div>
+    <script src="main.js"></script>
+</body>
+</html>
